@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shark Seafood - Kitchen & Bar</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+<body>
+
+    <div class="header">
+        <img src="logo resto hiu.jpg" alt="Logo Restoran Shark" class="logo">
+        <h1>Shark</h1>
+        <p class="tagline">Seafood Kitchen & Fresh Catch From The Ocean</p>
+    </div>
+
+    <div class="container">
+        <div class="section">
+            <h2>Menu Makanan Utama (Seafood)</h2>
+            <p class="section-hint">Klik tombol <strong>+</strong> pada menu untuk langsung memasukkan ke daftar pesanan
+                Anda.</p>
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Menu</th>
+                        <th>Harga</th>
+                        <th>Jumlah Pesan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Grilled King Prawn with Garlic Butter</td>
+                        <td>Rp 75.000</td>
+                        <td>
+                            <div class="qty-control">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('m1', -1)">-</button>
+                                <input type="number" id="m1" class="qty-input" value="0" min="0"
+                                    data-nama="Grilled King Prawn" data-harga="75000" onchange="updateRingkasan()">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('m1', 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Chili Mud Crab Singapore Style</td>
+                        <td>Rp 100.000</td>
+                        <td>
+                            <div class="qty-control">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('m2', -1)">-</button>
+                                <input type="number" id="m2" class="qty-input" value="0" min="0"
+                                    data-nama="Chili Mud Crab" data-harga="100000" onchange="updateRingkasan()">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('m2', 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Crispy Calamari Rings with Tartar Sauce</td>
+                        <td>Rp 55.000</td>
+                        <td>
+                            <div class="qty-control">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('m3', -1)">-</button>
+                                <input type="number" id="m3" class="qty-input" value="0" min="0"
+                                    data-nama="Crispy Calamari Rings" data-harga="55000" onchange="updateRingkasan()">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('m3', 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Pan-Seared Norwegian Salmon Lemon Herb</td>
+                        <td>Rp 120.000</td>
+                        <td>
+                            <div class="qty-control">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('m4', -1)">-</button>
+                                <input type="number" id="m4" class="qty-input" value="0" min="0"
+                                    data-nama="Pan-Seared Salmon" data-harga="120000" onchange="updateRingkasan()">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('m4', 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Shark Signature Seafood Platter (For 2-3)</td>
+                        <td>Rp 200.000</td>
+                        <td>
+                            <div class="qty-control">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('m5', -1)">-</button>
+                                <input type="number" id="m5" class="qty-input" value="0" min="0"
+                                    data-nama="Shark Seafood Platter" data-harga="200000" onchange="updateRingkasan()">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('m5', 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>Menu Minuman Segar</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Menu</th>
+                        <th>Harga</th>
+                        <th>Jumlah Pesan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Ocean Blue Lagoon Mocktail</td>
+                        <td>Rp 35.000</td>
+                        <td>
+                            <div class="qty-control">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('d1', -1)">-</button>
+                                <input type="number" id="d1" class="qty-input" value="0" min="0"
+                                    data-nama="Ocean Blue Lagoon" data-harga="35000" onchange="updateRingkasan()">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('d1', 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Fresh Young Coconut Ice (Kelapa Muda)</td>
+                        <td>Rp 25.000</td>
+                        <td>
+                            <div class="qty-control">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('d2', -1)">-</button>
+                                <input type="number" id="d2" class="qty-input" value="0" min="0"
+                                    data-nama="Fresh Young Coconut" data-harga="25000" onchange="updateRingkasan()">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('d2', 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Tropical Mango &amp; Passion Fruit Squash</td>
+                        <td>Rp 30.000</td>
+                        <td>
+                            <div class="qty-control">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('d3', -1)">-</button>
+                                <input type="number" id="d3" class="qty-input" value="0" min="0"
+                                    data-nama="Tropical Mango Squash" data-harga="30000" onchange="updateRingkasan()">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('d3', 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Iced Lemon Mint Tea Pitcher</td>
+                        <td>Rp 24.000</td>
+                        <td>
+                            <div class="qty-control">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('d4', -1)">-</button>
+                                <input type="number" id="d4" class="qty-input" value="0" min="0"
+                                    data-nama="Iced Lemon Mint Tea" data-harga="24000" onchange="updateRingkasan()">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('d4', 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>Menu Dessert</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Menu</th>
+                        <th>Harga</th>
+                        <th>Jumlah Pesan</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Coconut Pannacotta with Mango Coulis</td>
+                        <td>Rp 35.000</td>
+                        <td>
+                            <div class="qty-control">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('ds1', -1)">-</button>
+                                <input type="number" id="ds1" class="qty-input" value="0" min="0" data-nama="Coconut Pannacotta" data-harga="35000" onchange="updateRingkasan()">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('ds1', 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Warm Chocolate Lava Cake &amp; Vanilla Gelato</td>
+                        <td>Rp 42.000</td>
+                        <td>
+                            <div class="qty-control">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('ds2', -1)">-</button>
+                                <input type="number" id="ds2" class="qty-input" value="0" min="0" data-nama="Chocolate Lava Cake" data-harga="42000" onchange="updateRingkasan()">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('ds2', 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Sea Salt Caramel Cheesecake</td>
+                        <td>Rp 38.000</td>
+                        <td>
+                            <div class="qty-control">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('ds3', -1)">-</button>
+                                <input type="number" id="ds3" class="qty-input" value="0" min="0" data-nama="Sea Salt Caramel Cheesecake" data-harga="38000" onchange="updateRingkasan()">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('ds3', 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Tropical Fruit Platter with Honey Lime</td>
+                        <td>Rp 30.000</td>
+                        <td>
+                            <div class="qty-control">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('ds4', -1)">-</button>
+                                <input type="number" id="ds4" class="qty-input" value="0" min="0" data-nama="Tropical Fruit Platter" data-harga="30000" onchange="updateRingkasan()">
+                                <button type="button" class="qty-btn" onclick="ubahJumlah('ds4', 1)">+</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="section form-section" id="form-pemesanan">
+            <h2>Form Pemesanan</h2>
+
+            <div class="order-summary-box">
+                <p class="summary-title">🛒 Daftar Menu yang Dipilih:</p>
+                <div id="daftar-pesanan" class="empty-cart">Belum ada menu yang dipilih. Silakan klik tombol (+) pada
+                    tabel menu di atas.</div>
+                <div class="total-bar">
+                    <span>Total Harga:</span>
+                    <strong id="total-harga">Rp 0</strong>
+                </div>
+            </div>
+
+            <form id="orderForm" onsubmit="kirimPesanan(event)">
+                <div class="form-group">
+                    <label for="nama">Nama Pelanggan:</label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap Anda" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="contoh@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="catatan">Catatan Pesanan (Level Pedas / Permintaan Khusus):</label>
+                    <textarea id="catatan" name="catatan" rows="4"
+                        placeholder="Contoh: Saus kepiting jangan terlalu pedas, es kelapa gula pisah, minta tambahan jeruk nipis..."
+                        required></textarea>
+                </div>
+
+                <button type="submit">Pesan Sekarang</button>
+            </form>
+        </div>
+    </div>
+
+    <div id="popupModal" class="modal-overlay">
+        <div class="modal-box">
+            <div class="modal-icon">🦈</div>
+            <h3>Pesanan Berhasil Diterima!</h3>
+            <p id="modalGreeting">Terima kasih telah memesan di <strong>Shark Seafood</strong>.</p>
+            <div id="modalRincian" class="modal-receipt"></div>
+            <p class="modal-note">Pesanan Anda sedang disiapkan oleh chef kami, mohon ditunggu dan terimakasih</p>
+            <button type="button" class="modal-close-btn" onclick="tutupPopup()">Selesai &amp; Tutup</button>
+        </div>
+    </div>
+
+    <div class="footer">
+        <p class="footer-brand">Shark Seafood Kitchen &amp; Bar</p>
+        <p>📍 Jl. Italy Sulfat</p>
+        <p class="copyright">&copy; 2026 Shark Restoran. Hak Cipta Dilindungi.</p>
+    </div>
+
+    <script>
+        function formatRupiah(angka) {
+            return 'Rp ' + angka.toLocaleString('id-ID');
+        }
+
+        function ubahJumlah(idInput, delta) {
+            const input = document.getElementById(idInput);
+            let nilai = parseInt(input.value) || 0;
+            nilai = Math.max(0, nilai + delta);
+            input.value = nilai;
+            updateRingkasan();
+        }
+
+        function updateRingkasan() {
+            const inputs = document.querySelectorAll('.qty-input');
+            const daftarContainer = document.getElementById('daftar-pesanan');
+            const totalEl = document.getElementById('total-harga');
+
+            let itemHTML = '<ul class="summary-list">';
+            let total = 0;
+            let adaPesanan = false;
+
+            inputs.forEach(input => {
+                const qty = parseInt(input.value) || 0;
+                if (qty > 0) {
+                    adaPesanan = true;
+                    const nama = input.getAttribute('data-nama');
+                    const harga = parseInt(input.getAttribute('data-harga'));
+                    const subtotal = qty * harga;
+                    total += subtotal;
+                    itemHTML += `<li><span><strong>${qty}x</strong> ${nama}</span> <span>${formatRupiah(subtotal)}</span></li>`;
+                }
+            });
+
+            itemHTML += '</ul>';
+
+            if (adaPesanan) {
+                daftarContainer.innerHTML = itemHTML;
+                daftarContainer.classList.remove('empty-cart');
+            } else {
+                daftarContainer.innerHTML = 'Belum ada menu yang dipilih. Silakan klik tombol (+) pada tabel menu di atas.';
+                daftarContainer.classList.add('empty-cart');
+            }
+
+            totalEl.textContent = formatRupiah(total);
+        }
+
+        function kirimPesanan(event) {
+            event.preventDefault();
+
+            const inputs = document.querySelectorAll('.qty-input');
+            let totalItem = 0;
+            let totalHarga = 0;
+            let listRincian = '';
+
+            inputs.forEach(input => {
+                const qty = parseInt(input.value) || 0;
+                if (qty > 0) {
+                    totalItem += qty;
+                    const nama = input.getAttribute('data-nama');
+                    const harga = parseInt(input.getAttribute('data-harga'));
+                    totalHarga += qty * harga;
+                    listRincian += `<div>• ${qty}x ${nama} (${formatRupiah(qty * harga)})</div>`;
+                }
+            });
+
+            if (totalItem === 0) {
+                alert('Silakan pilih minimal 1 menu seafood atau minuman terlebih dahulu dengan menekan tombol (+) pada tabel menu!');
+                return;
+            }
+
+            const namaPelanggan = document.getElementById('nama').value;
+            const catatan = document.getElementById('catatan').value;
+
+            document.getElementById('modalGreeting').innerHTML = `Halo <strong>${namaPelanggan}</strong>, pesanan Anda di <strong>Shark Seafood</strong> sudah kami terima!`;
+            document.getElementById('modalRincian').innerHTML = `
+                <div class="receipt-items">${listRincian}</div>
+                <div class="receipt-note"><strong>Catatan:</strong> "${catatan}"</div>
+                <div class="receipt-total">Total Bayar: <strong>${formatRupiah(totalHarga)}</strong></div>
+            `;
+
+            document.getElementById('popupModal').classList.add('show');
+        }
+
+        function tutupPopup() {
+            document.getElementById('popupModal').classList.remove('show');
+            document.getElementById('orderForm').reset();
+            document.querySelectorAll('.qty-input').forEach(input => input.value = 0);
+            updateRingkasan();
+        }
+    </script>
+
+</body>
+
+</html>
